@@ -1,5 +1,3 @@
-# Creating Custom Signals
-
 There are a few types of `Signal`s defined by the framework, each capturing some specific type of value and possibly some context around it. Most types of values will be logged using a `WrapperSignal`, unless a more appropriate type exists. Defining a custom signal requires subclassing `Signal`. However, in many cases, it may be less work to just subclass `WrappedSignal` instead.
 
 As an example, let's say we're creating a custom signal for this simple struct:
