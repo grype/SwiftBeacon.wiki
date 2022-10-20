@@ -1,6 +1,6 @@
 Certain signals are designed to capture a stack trace that lead to emitting them. Such signals are `ContextSignal` and `ErrorSignal`. However, if the binary was stripped of DSYMs, these stack traces will be rather crypting, only showing a memory address. In order to symbolicate those stack traces we need to know a couple of things:
 
-1. We need to know the load address of the binary and all the MachO images it loads
+1. The load address of the binary and of all the loaded MachO images
 2. The host's architecture
 
 In order to collect this information at run time, there exist two special signals:
